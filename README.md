@@ -1,0 +1,2 @@
+# vr-assets
+Chinese Copypasta
